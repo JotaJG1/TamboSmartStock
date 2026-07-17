@@ -25,9 +25,8 @@ Sigue estos pasos para desplegar el proyecto en tu máquina local:
 
 1. **Clonar el repositorio:**
    bash
-   git clone [https://github.com/TU_USUARIO/tambo-smart-stock.git](https://github.com/TU_USUARIO/tambo-smart-stock.git)
-   cd tambo-smart-stock
-
+   git clone [https://github.com/JotaJG1/TamboSmartStock.git](https://github.com/JotaJG1/TamboSmartStock.git)
+   cd TamboSmartStock
 
 
 2. **Instalar las dependencias:**
